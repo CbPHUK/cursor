@@ -1,0 +1,8 @@
+# Личный прогресс ученика
+.progress.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
